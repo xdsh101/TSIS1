@@ -1,0 +1,5 @@
+name,email,birthday,group,phone,phone_type
+Alice,alice@gmail.com,2000-05-01,Friend,+77001234567,mobile
+Alice,alice@gmail.com,2000-05-01,Friend,+77271234567,work
+Bob,bob@company.com,1998-09-21,Work,+77007654321,mobile
+Carol,carol@mail.com,2001-12-11,Family,+77005550000,home
